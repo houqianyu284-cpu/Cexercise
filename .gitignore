@@ -1,0 +1,29 @@
+﻿# ---- Visual Studio ----
+.vs/
+*.user
+*.suo
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+ipch/
+
+# ---- 编译产物 ----
+x64/
+Debug/
+Release/
+*.exe
+*.pdb
+*.ilk
+*.obj
+*.idb
+*.tlog
+*.lastbuildstate
+*.log
+Project1.exe
+Project1.pdb
+
+# ---- 其它 ----
+*.tmp
+Thumbs.db
+desktop.ini
