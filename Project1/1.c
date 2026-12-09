@@ -5,8 +5,8 @@ int main()
 {
 	/*int n = 1;同一作用域里重复定义同名变量（redefinition）会报错*/
 	int n = 100;/*int n =100是设一个值为100的函数n*/
-	printf("hello\nworld Fuck You Bitch %d %d %d\n", n, n, n);
-	printf("%s\n", "Fuck You shoto");//%s打印字符串
+	printf("helloworld\nFuck You Nansu %d %d %d\n", n, n, n);
+	printf("%s\n", "Fuck You Shoto");//%s打印字符串
 	printf("%d\n", 100);//%d是在hello字符串后面加上数字(十进制的形式打印整数）
 	printf("%c\n", 'X');//%c打印单个字符(单引号，双引号是字符串）
 	printf("%f\n", 3.14);//%f打印单个小数
@@ -20,6 +20,6 @@ int main()
 		printf("%c ", i);
 	}
 	printf("\n%c\n", 'X');
-	printf("%c\n", 88);//这里的绿色无‘的数字是ASCII编码的字符位置
+	printf("%c\n", 88);//这里无‘的数字是ASCII编码的字符位置
 	return 0;//return0函数立刻结束并返回值，且不会执行后面的代码
 }
