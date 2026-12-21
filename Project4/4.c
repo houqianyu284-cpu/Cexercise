@@ -1,5 +1,7 @@
 #include <stdio.h>
 #include <stdbool.h>
+#include <limits.h>/* 整型取值范围 */
+#include <float.h> 
 int main(void) {//(void)告诉编译器此函数无参，传参报错
 	//()内无内容是参数个数未知，编译器不检查，（int argc,char argv*[])接收命令行参数，argument count，argument vector参数数组/列表
 	printf("hehe\n" );/*这个就是注释(不支持嵌套）*/
@@ -33,7 +35,10 @@ int main(void) {//(void)告诉编译器此函数无参，传参报错
 	//_Bool/bool只能赋值true，false，0，任何非零值（都会变成1）
 	if (flag)
 		printf("i like c\n");
-
+	/*字符类型*/
+	//存储的是ASCII值，ASCII值是整数，字符类型属于整形
+	signed char c;
+	unsigned char c;//与int不同，int等同于signed int
 	/*sizeof（类型） 计算类型的长度，需要用%zu来打印*/
 	printf("%zu\n", sizeof(char));
 	printf("%zu\n", sizeof(int));//输出结果为4字节
@@ -42,6 +47,10 @@ int main(void) {//(void)告诉编译器此函数无参，传参报错
 	printf("%zu\n", sizeof num);
 	
 	//1字节char/bool ==8 bit位，2字节short，4字节int/8long（c规定sizeof（long）>=sizeof(int))/float，8字节longlong/double，8/16字节long double
-	//总能表示的值=2^n(bit位) eg：char值=2^8=256  unsigned range从0开始 0—255
+	//总能表示的值=2^n(bit位) eg：char值=2^8=256  unsigned range从0开始 0—255 signed 2^7 = -128-127 最大值127
+	
+	//limits.h放的是整型类型的取值范围，float.h浮点形类型取值范围
+	printf("%d\n", INT_MAX);  
+	printf("%d\n", INT_MIN);
 	return 0;
 }
