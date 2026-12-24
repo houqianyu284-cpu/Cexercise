@@ -13,27 +13,8 @@ int main(void) {
 		printf("%d\n", num);//全局局部重名，局部优先
 		//内存分为三个区域：栈区，堆区，静态区
 		//局部变量存储在内存的栈区stack
-		//全局变量放在内存静态区
-		//堆区用于动态内存管理（malloc，calloc，realloc）
+		//全局变量放在内存静态区static
+		//堆区heap用于动态内存管理（malloc，calloc，realloc）
 	}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 }
